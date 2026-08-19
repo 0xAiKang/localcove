@@ -173,7 +173,7 @@ export function StatusBar({
           <button
             type="button"
             onClick={() => openReleaseNotes(appVersion)}
-            title={`See what's new in RunHQ ${appVersion}`}
+            title={`See what's new in LocalCove ${appVersion}`}
             className="bg-accent/10 text-fg ring-accent/25 hover:bg-accent/20 hover:ring-accent/45 ml-2 inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 font-medium ring-1 transition-colors"
           >
             <Sparkles className="text-accent h-3 w-3" />

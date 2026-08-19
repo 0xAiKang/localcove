@@ -4,7 +4,7 @@
  * A 4-step modal carousel that introduces the three things a new user cannot
  * discover on their own by looking at the UI:
  *
- *   1. That RunHQ exists as a proper app (brand moment / reassurance).
+ *   1. That LocalCove exists as a proper app (brand moment / reassurance).
  *   2. The global shortcut (⌘/Ctrl + Shift + K) and the in-app shortcut
  *      (⌘/Ctrl + K), because the Quick Action window is the single biggest
  *      force multiplier and is otherwise invisible.
@@ -52,7 +52,7 @@ export function WelcomeTour({ onClose, reopened = false }: Props) {
         id: 'welcome',
         icon: <Sparkles className="h-4 w-4" />,
         eyebrow: 'Welcome',
-        title: 'Meet RunHQ',
+        title: 'Meet LocalCove',
         body: (
           <>
             Your local dev services — Node, Go, .NET, Python, Docker and friends — all in{' '}
@@ -72,7 +72,7 @@ export function WelcomeTour({ onClose, reopened = false }: Props) {
             Press <Kbd>{MOD}</Kbd> <Kbd>⇧</Kbd> <Kbd>K</Kbd> from{' '}
             <span className="text-fg font-medium">any app</span> to open Quick Action — a floating
             command bar for starting services, jumping between them, or scanning a new project.
-            Inside RunHQ, the plain <Kbd>{MOD}</Kbd> <Kbd>K</Kbd> does the same.
+            Inside LocalCove, the plain <Kbd>{MOD}</Kbd> <Kbd>K</Kbd> does the same.
           </>
         ),
         visual: <ShortcutVisual />,
@@ -89,9 +89,9 @@ export function WelcomeTour({ onClose, reopened = false }: Props) {
         title: 'Lives in your menu bar',
         body: (
           <>
-            Closing the window <span className="text-fg font-medium">doesn&apos;t quit</span> RunHQ
-            — it keeps supervising your services in the background. Click the tray icon or press{' '}
-            <Kbd>{MOD}</Kbd> <Kbd>⇧</Kbd> <Kbd>K</Kbd> to bring it back. To actually exit, use{' '}
+            Closing the window <span className="text-fg font-medium">doesn&apos;t quit</span>{' '}
+            LocalCove — it keeps supervising your services in the background. Click the tray icon or
+            press <Kbd>{MOD}</Kbd> <Kbd>⇧</Kbd> <Kbd>K</Kbd> to bring it back. To actually exit, use{' '}
             <span className="text-fg font-medium">Quit</span> from the tray menu.
           </>
         ),

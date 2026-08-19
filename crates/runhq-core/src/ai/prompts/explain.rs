@@ -37,7 +37,7 @@ pub fn build_explain_diff_prompt(
     user.push_str(&truncate_with_marker(
         diff,
         MAX_EXPLAIN_DIFF_CHARS,
-        "[diff truncated by RunHQ — only the leading hunks were sent]",
+        "[diff truncated by LocalCove — only the leading hunks were sent]",
     ));
     user.push_str("\n```\n");
 
@@ -83,7 +83,7 @@ pub fn build_log_triage_prompt(
         user.push_str(&truncate_with_marker(
             &joined,
             MAX_LOG_TRIAGE_CHARS,
-            "[log context truncated by RunHQ]",
+            "[log context truncated by LocalCove]",
         ));
         user.push_str("\n```\n");
     }
@@ -98,7 +98,7 @@ pub fn build_log_triage_prompt(
 /// that aren't there. Output is intentionally short — this lives in a
 /// hover popover, not a full panel.
 pub fn build_explain_project_prompt(facts_block: &str) -> Vec<ChatMessage> {
-    let system_base = "You are RunHQ's dashboard explainer. The user is asking why a project card is showing warnings. \
+    let system_base = "You are LocalCove's dashboard explainer. The user is asking why a project card is showing warnings. \
                   Answer in GitHub-flavoured Markdown as one tight paragraph of at most four sentences — no bullets, no headers, no preamble. \
                   Cite the concrete facts you were given (vulnerability counts, days since last activity, dirty file count, branch ahead/behind); never invent numbers. \
                   End with one concrete next action in backticks when obvious (for example `npm audit fix` or `git pull`); otherwise end with a single sentence describing the next step the engineer would take.";

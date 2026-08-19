@@ -21,7 +21,7 @@ use super::common::{MAX_WORKSPACE_FACTS_CHARS, NO_SCRATCHPAD_DIRECTIVE};
 /// edge case), we tail-trim and add an explicit "[trimmed]" note
 /// so the model knows it's not seeing the full picture.
 pub fn build_workspace_report_prompt(facts_json: &str) -> Vec<ChatMessage> {
-    let system_base = "You are RunHQ's portfolio-review assistant — an experienced tech lead reading a one-page workspace snapshot for a working engineer. \
+    let system_base = "You are LocalCove's portfolio-review assistant — an experienced tech lead reading a one-page workspace snapshot for a working engineer. \
                   Answer in GitHub-flavoured Markdown using exactly four sections in this order: \
                   **TL;DR** (one sentence — the single most important thing to do today), \
                   **Risk hotspots** (up to four bullets, each naming a specific project and the concrete reason it's risky — RCE-class CVEs, repeated crashes, dirty trees blocking deploys, weeks of staleness on a critical service), \

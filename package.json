@@ -1,14 +1,14 @@
 {
-  "name": "runhq",
+  "name": "localcove",
   "private": true,
   "version": "1.1.0",
-  "description": "The universal local service orchestrator.",
+  "description": "A private local cockpit for projects, services, ports, logs, and Git state.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://runhq.dev",
+  "homepage": "https://github.com/0xAiKang/localcove",
   "repository": {
     "type": "git",
-    "url": "https://github.com/erdembas/runhq.git"
+    "url": "https://github.com/0xAiKang/localcove.git"
   },
   "packageManager": "pnpm@9.14.4",
   "engines": {

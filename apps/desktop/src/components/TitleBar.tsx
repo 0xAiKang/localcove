@@ -43,7 +43,7 @@ export function TitleBar() {
         <span className="bg-accent/15 text-accent rounded-app-sm inline-flex h-5 w-5 items-center justify-center">
           <Zap className="h-3 w-3" />
         </span>
-        <span className="text-fg text-[12px] font-semibold tracking-tight">RunHQ</span>
+        <span className="text-fg text-[12px] font-semibold tracking-tight">LocalCove</span>
       </div>
 
       {/*

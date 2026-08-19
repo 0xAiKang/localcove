@@ -16,7 +16,7 @@ export function ShortcutVisual() {
         <Kbd>{MOD_SYMBOL}</Kbd>
         <span className="text-fg-dim">+</span>
         <Kbd>K</Kbd>
-        <span className="text-fg-dim ml-2 text-[11px]">— inside RunHQ</span>
+        <span className="text-fg-dim ml-2 text-[11px]">— inside LocalCove</span>
       </div>
     </div>
   );

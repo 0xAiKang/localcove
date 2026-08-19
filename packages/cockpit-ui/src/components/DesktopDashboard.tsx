@@ -248,7 +248,7 @@ export function DesktopDashboard({
       style={{ height: 760 }}
     >
       <TitleBar
-        title="RunHQ"
+        title="LocalCove"
         rightSlot={
           <span className="bg-status-running/15 text-status-running flex items-center gap-1 rounded-md px-2 py-0.5 text-[10.5px] font-semibold">
             <span className="bg-status-running h-1.5 w-1.5 rounded-full" />

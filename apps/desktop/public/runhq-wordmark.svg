@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-label="RunHQ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 140" role="img" aria-label="LocalCove">
   <defs>
     <linearGradient id="rhq-wm-ember" x1="0" y1="0" x2="0" y2="140" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FB923C"/>
-      <stop offset="1" stop-color="#FDBA74"/>
+      <stop offset="0" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#0F766E"/>
     </linearGradient>
     <radialGradient id="rhq-wm-gloss" cx="30" cy="25" r="80" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
@@ -16,13 +16,14 @@
     <rect x="0.5" y="0.5" width="119" height="119" rx="25.5" ry="25.5"
           fill="none" stroke="#FFFFFF" stroke-opacity="0.22"/>
 
-    <g transform="translate(22,22) scale(3.17)">
-      <path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 Z" fill="#FFF7ED"/>
+    <g transform="translate(12,12) scale(4)">
+      <path d="M18.4 5.4A8.5 8.5 0 1 0 18.4 18a7.4 7.4 0 1 1 0-12.6Z" fill="#ECFEFF"/>
+      <path d="M6.5 13.7c2 1.3 4 1.2 6-.4 2-1.5 4-1.6 6.2-.3" fill="none" stroke="#99F6E4" stroke-width="1.7" stroke-linecap="round"/>
     </g>
   </g>
 
   <g font-family="Inter, 'SF Pro Display', system-ui, sans-serif" font-weight="800"
      font-size="64" letter-spacing="-1.5">
-    <text x="148" y="92" fill="currentColor">Run<tspan fill="#FB923C">HQ</tspan></text>
+    <text x="148" y="92" fill="currentColor">Local<tspan fill="#0F766E">Cove</tspan></text>
   </g>
 </svg>

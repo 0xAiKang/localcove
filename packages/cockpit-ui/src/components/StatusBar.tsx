@@ -72,7 +72,7 @@ export function StatusBar({
           <MoonStar className="h-3 w-3" /> Dark
         </span>
         <a
-          href={releaseNotesHref ?? 'https://github.com/erdembas/runner-hq/releases'}
+          href={releaseNotesHref ?? 'https://github.com/0xAiKang/localcove/releases'}
           className="bg-accent/12 text-accent hover:bg-accent/20 flex items-center gap-1 rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold transition"
           target="_blank"
           rel="noreferrer"

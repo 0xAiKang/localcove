@@ -1,6 +1,7 @@
-# Contributing to RunHQ
+# Contributing to LocalCove
 
-First — thank you. RunHQ is a small, opinionated tool. The fastest way to help is to try it on your own projects and file an issue when it breaks or feels awkward.
+LocalCove is a downstream of RunHQ. Keep changes isolated and reviewable so the
+project can continue to absorb upstream fixes without unnecessary conflicts.
 
 ## Ground rules
 
@@ -55,9 +56,12 @@ Keep providers idempotent and side-effect-free: detect, never mutate.
 Please include:
 
 - OS + version.
-- RunHQ version (top-left corner of the app).
+- LocalCove version (top-left corner of the app).
 - A minimal reproduction — ideally the `package.json` / `go.mod` / command that triggers it.
-- Contents of `~/.runhq/config.json` (redact anything sensitive).
+- Contents of `~/.localcove/config.json` (redact anything sensitive).
+
+Before changing shared architecture, read [UPSTREAM.md](./UPSTREAM.md). Generic
+fixes that also benefit RunHQ should be considered for an upstream pull request.
 
 ## Code of Conduct
 

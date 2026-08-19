@@ -42,7 +42,7 @@ export function DangerCategory({ description }: { description?: string }) {
 
       <SettingsSection
         title="Workspace reset"
-        description="Remove every service, stack, and section from this workspace. The underlying project directories on disk are untouched — only the RunHQ workspace state is wiped."
+        description="Remove every service, stack, and section from this workspace. The underlying project directories on disk are untouched — only the LocalCove workspace state is wiped."
       >
         <FullReset />
       </SettingsSection>

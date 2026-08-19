@@ -59,9 +59,9 @@ export function DashboardSkeleton() {
             <header className="flex flex-col gap-5 @3xl/main:flex-row @3xl/main:items-end @3xl/main:justify-between">
               <div className="min-w-0">
                 {/*
-                  Eyebrow row: brand badge + RunHQ name + greeting.
+                  Eyebrow row: brand badge + LocalCove name + greeting.
                   We render the actual brand glyph (it's instantly
-                  available) so the screen always *says* "RunHQ"
+                  available) so the screen always *says* "LocalCove"
                   even mid-skeleton. Only the dynamic text bits
                   ("Good morning", "v0.6.0") become bars.
                 */}
@@ -69,7 +69,7 @@ export function DashboardSkeleton() {
                   <span className="from-accent to-accent-hover border-accent/40 inline-flex h-5 w-5 items-center justify-center rounded-md border bg-gradient-to-br text-white shadow-[0_2px_8px_-2px_rgb(var(--accent)/0.6)]">
                     <Zap className="h-3 w-3" />
                   </span>
-                  <span className="text-fg">RunHQ</span>
+                  <span className="text-fg">LocalCove</span>
                   <SkeletonBar className="h-2 w-8 opacity-60" />
                   <span className="text-fg-dim mx-1 opacity-30">·</span>
                   <SkeletonBar className="h-2 w-20 opacity-60" />

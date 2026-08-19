@@ -65,7 +65,7 @@ export function NotesToolbar({
         )}
         <span
           className="border-border/60 bg-surface-raised/60 text-fg-muted inline-flex shrink-0 items-center gap-1 rounded border px-1.5 py-px font-sans text-[10px] tracking-wide uppercase"
-          title="These notes live in your local RunHQ folder — not in the repo. Nothing here is committed or shared."
+          title="These notes live in your local LocalCove folder — not in the repo. Nothing here is committed or shared."
         >
           <Lock className="h-2.5 w-2.5" />
           Local

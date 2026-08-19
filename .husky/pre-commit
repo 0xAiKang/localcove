@@ -4,14 +4,17 @@
 # Prepend the common install locations so the hook works everywhere.
 export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$HOME/Library/pnpm:$HOME/.volta/bin:$PATH"
 
-# If nvm is installed, load it so the currently-selected Node version
-# (and any Corepack-shimmed pnpm) becomes available in PATH.
-if [ -z "${NVM_DIR:-}" ] && [ -d "$HOME/.nvm" ]; then
-  export NVM_DIR="$HOME/.nvm"
-fi
-if [ -s "${NVM_DIR:-/dev/null}/nvm.sh" ]; then
-  # shellcheck disable=SC1091
-  . "$NVM_DIR/nvm.sh"
+# If PATH already provides both tools, keep that coherent toolchain. Loading
+# nvm on top of Homebrew Node can fail when npm's builtin prefix is
+# `/opt/homebrew`. Fall back to nvm only when the hook still lacks a tool.
+if ! command -v node >/dev/null 2>&1 || ! command -v pnpm >/dev/null 2>&1; then
+  if [ -z "${NVM_DIR:-}" ] && [ -d "$HOME/.nvm" ]; then
+    export NVM_DIR="$HOME/.nvm"
+  fi
+  if [ -s "${NVM_DIR:-/dev/null}/nvm.sh" ]; then
+    # shellcheck disable=SC1091
+    . "$NVM_DIR/nvm.sh"
+  fi
 fi
 
 if ! command -v pnpm >/dev/null 2>&1; then

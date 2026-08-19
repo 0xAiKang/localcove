@@ -8,8 +8,8 @@ export function AiProviderEmptyState({ onAdd }: { onAdd: () => void }) {
       <div className="text-center">
         <div className="text-fg text-[13px] font-semibold">No AI providers yet</div>
         <p className="text-fg-dim mt-1 max-w-[380px] text-[11.5px] leading-snug">
-          Point RunHQ at any OpenAI-compatible endpoint — a hosted gateway with your own key, or a
-          local server like Ollama or LM Studio. Three fields: URL, optional key, model.
+          Point LocalCove at any OpenAI-compatible endpoint — a hosted gateway with your own key, or
+          a local server like Ollama or LM Studio. Three fields: URL, optional key, model.
         </p>
       </div>
       <Button

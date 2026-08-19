@@ -147,7 +147,7 @@ export function ServiceGeneralTab({
           checked={form.autoStart}
           onChange={(autoStart) => patch({ autoStart })}
           label="Auto-start on app launch"
-          description="Automatically start this service when RunHQ opens."
+          description="Automatically start this service when LocalCove opens."
         />
       </div>
     </div>

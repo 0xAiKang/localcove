@@ -7,7 +7,7 @@ use tauri::{
 use crate::window::focus_main_window;
 
 pub(crate) fn install_tray(app: &mut tauri::App) -> tauri::Result<()> {
-    let show = MenuItem::with_id(app, "show", "Show RunHQ", true, None::<&str>)?;
+    let show = MenuItem::with_id(app, "show", "Show LocalCove", true, None::<&str>)?;
     let new_service = MenuItem::with_id(app, "new-service", "New Service…", true, None::<&str>)?;
     let new_stack = MenuItem::with_id(app, "new-stack", "New Stack…", true, None::<&str>)?;
     let scan = MenuItem::with_id(app, "scan", "Discover projects…", true, None::<&str>)?;
@@ -21,7 +21,7 @@ pub(crate) fn install_tray(app: &mut tauri::App) -> tauri::Result<()> {
     let _tray = TrayIconBuilder::new()
         .menu(&menu)
         .show_menu_on_left_click(false)
-        .tooltip("RunHQ")
+        .tooltip("LocalCove")
         .icon(app.default_window_icon().unwrap().clone())
         .on_menu_event(|app, event| match event.id.as_ref() {
             "show" => focus_main_window(app.clone()),

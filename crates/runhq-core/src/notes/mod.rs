@@ -1,6 +1,6 @@
 //! Per-project Markdown notes — multi-note edition.
 //!
-//! Notes live at `$RUNHQ_HOME/notes/<service-id>/<note-name>.md` and are
+//! Notes live at `$LOCALCOVE_HOME/notes/<service-id>/<note-name>.md` and are
 //! also concatenated into AI project context.
 
 mod constants;

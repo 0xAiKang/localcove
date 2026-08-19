@@ -177,7 +177,7 @@ export function AiProviderForm({ state, onCancel, onSaved }: AiProviderFormProps
         hint={
           isLocalUrl
             ? 'Local servers like Ollama or LM Studio usually ignore this. Leave blank or use any placeholder.'
-            : 'Stored locally in your RunHQ config. Some self-hosted gateways do not require a key.'
+            : 'Stored locally in your LocalCove config. Some self-hosted gateways do not require a key.'
         }
       >
         <div className="relative">
@@ -243,7 +243,7 @@ export function AiProviderForm({ state, onCancel, onSaved }: AiProviderFormProps
             </span>
           </span>
         }
-        hint="Hard ceiling on response length, in tokens. Leave blank for no cap — RunHQ will let your provider's own model-aware default apply (the right call for long-context models like Gemini 1M or Claude 200K, where you want big diff-history walk-throughs to fit). Set a number to clamp every AI surface (chat, diff explainer, log triage, standup, project, commit) — useful on small local models or when you want predictable costs. Common starting points: 4096 (most cloud models), 8192 (gpt-4o, Claude), or 32768+ for thinking models."
+        hint="Hard ceiling on response length, in tokens. Leave blank for no cap — LocalCove will let your provider's own model-aware default apply (the right call for long-context models like Gemini 1M or Claude 200K, where you want big diff-history walk-throughs to fit). Set a number to clamp every AI surface (chat, diff explainer, log triage, standup, project, commit) — useful on small local models or when you want predictable costs. Common starting points: 4096 (most cloud models), 8192 (gpt-4o, Claude), or 32768+ for thinking models."
       >
         <Input
           mono

@@ -44,8 +44,8 @@ export function buildLogChatPayload(input: LogChatPayloadInput): LogChatPayload 
   if (serviceName) headerBits.push(`service: \`${serviceName}\``);
   if (runtime) headerBits.push(`runtime: \`${runtime}\``);
   const header = headerBits.length
-    ? `User right-clicked a log line in RunHQ. ${headerBits.join(' · ')}.`
-    : 'User right-clicked a log line in RunHQ.';
+    ? `User right-clicked a log line in LocalCove. ${headerBits.join(' · ')}.`
+    : 'User right-clicked a log line in LocalCove.';
 
   const contextSystemMessage = [
     header,

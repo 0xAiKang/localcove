@@ -90,7 +90,7 @@ export function PreviewBody({ content, serviceName, wide }: PreviewBodyProps) {
         </p>
         <p className="text-fg-muted/90 max-w-sm text-[11px] leading-relaxed">
           <Lock className="mr-1 inline-block h-3 w-3 align-[-2px]" />
-          Local-only — saved to your RunHQ folder, never to the repo.
+          Local-only — saved to your LocalCove folder, never to the repo.
         </p>
       </div>
     );

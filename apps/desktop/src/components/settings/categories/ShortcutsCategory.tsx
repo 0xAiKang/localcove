@@ -295,7 +295,7 @@ function ShortcutRow({ meta, value, onChange, onReset, conflict }: ShortcutRowPr
         title={
           meta.scope === 'global'
             ? 'Registered with the OS — fires from anywhere, requires an app restart to re-register.'
-            : 'Window-level — fires only while the RunHQ window has focus, takes effect immediately.'
+            : 'Window-level — fires only while the LocalCove window has focus, takes effect immediately.'
         }
       >
         {meta.scope}

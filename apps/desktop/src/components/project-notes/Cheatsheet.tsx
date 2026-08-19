@@ -25,7 +25,7 @@ export function Cheatsheet({ onClose }: CheatsheetProps) {
           <p className="text-fg/80 leading-relaxed">
             Notes are local-only — they live in{' '}
             <code className="text-fg/90 font-mono">
-              $RUNHQ_HOME/notes/&lt;service-id&gt;/&lt;name&gt;.md
+              $LOCALCOVE_HOME/notes/&lt;service-id&gt;/&lt;name&gt;.md
             </code>{' '}
             on this machine. Nothing here ends up in the project repo,
             <code className="text-fg/90 mx-1 font-mono">git status</code>, or remote sync.

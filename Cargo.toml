@@ -9,5 +9,5 @@ members = [
 edition = "2021"
 rust-version = "1.77"
 license = "MIT"
-repository = "https://github.com/erdembas/runhq"
+repository = "https://github.com/0xAiKang/localcove"
 authors = ["Erdem Baş <erdembas@users.noreply.github.com>"]

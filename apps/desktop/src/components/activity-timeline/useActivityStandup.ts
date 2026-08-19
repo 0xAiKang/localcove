@@ -15,7 +15,7 @@ export function useActivityStandup(onCopied: () => void) {
       const contextSystemMessage = [
         'User is asking the AI to polish a standup note. Output exactly three sections in GitHub-flavoured Markdown: **Yesterday**, **Today**, **Blockers**. Each section: 1–4 short bullets, present tense for "Today", past tense for "Yesterday". Empty sections render as "_(none)_". Reference real project names from the raw notes. Do not invent activity. The first character of your reply must be a `#` or `**`.',
         '',
-        'Raw activity (last 24h, exported from RunHQ timeline):',
+        'Raw activity (last 24h, exported from LocalCove timeline):',
         '```markdown',
         text,
         '```',

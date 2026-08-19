@@ -1,5 +1,4 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { UpdateBanner } from '@/components/UpdateBanner';
 import { SidebarRail } from '@/components/SidebarRail';
 import { LogPanel } from '@/components/LogPanel';
 import { PortManager } from '@/components/PortManager';
@@ -101,7 +100,6 @@ export function AppShell({ contextMenu, startScan }: AppShellProps) {
         <RightActivityBar />
       </div>
 
-      <UpdateBanner />
       <StatusBar
         onOpenPortManager={openPortManager}
         onOpenSettings={() => openSettings('shortcuts')}

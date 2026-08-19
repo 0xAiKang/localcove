@@ -37,7 +37,7 @@ export function TitleBar({ title, rightSlot, searchSlot, className }: Props) {
       </div>
       <div className="text-fg-muted ml-1 flex items-center gap-1.5 text-[11.5px] font-medium">
         <span className="bg-accent inline-block h-3 w-3 rounded-[3px]" aria-hidden />
-        <span>{title ?? 'RunHQ'}</span>
+        <span>{title ?? 'LocalCove'}</span>
       </div>
       <div className="mx-auto flex max-w-md flex-1 items-center justify-center">
         {searchSlot ?? (

@@ -122,7 +122,7 @@ export function TerminalPane({ id, cwd }: Props) {
 
     // Web links addon — turn anything that looks like an http(s) URL
     // into a clickable region. The default click handler navigates
-    // the *current* webview, which would replace RunHQ with the
+    // the *current* webview, which would replace LocalCove with the
     // target page (catastrophic). We override with a custom handler
     // that routes through `ipc.openUrl`, which uses the OS opener
     // (`open` on macOS, `start` on Windows, `xdg-open` on Linux) so

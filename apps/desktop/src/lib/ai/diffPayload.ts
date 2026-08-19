@@ -63,7 +63,7 @@ export function buildDiffChatPayload(input: DiffChatPayloadInput): DiffChatPaylo
   let trimmed = diff;
   let truncated = false;
   if (trimmed.length > MAX_DIFF_CHARS) {
-    trimmed = `${trimmed.slice(0, MAX_DIFF_CHARS)}\n[diff truncated by RunHQ — only the leading hunks were sent]`;
+    trimmed = `${trimmed.slice(0, MAX_DIFF_CHARS)}\n[diff truncated by LocalCove — only the leading hunks were sent]`;
     truncated = true;
   }
 
@@ -76,7 +76,7 @@ export function buildDiffChatPayload(input: DiffChatPayloadInput): DiffChatPaylo
   const filePart = filePath ? `File: \`${filePath}\`\n\n` : '';
 
   const contextSystemMessage = [
-    'User clicked "Explain" on a diff in RunHQ. Write plain English in GitHub-flavoured Markdown — clarity over completeness. Lead with a one-line bold summary of the diff. Follow it with up to five short bullets describing the actual changes. If there are real risks (nullability, missing tests, off-by-ones, breaking changes), add a brief **Review concerns** section; otherwise omit it. Reference the real symbols and file paths from the diff when they help. Never invent code that isn\'t in the diff. Never wrap your final answer in code fences.',
+    'User clicked "Explain" on a diff in LocalCove. Write plain English in GitHub-flavoured Markdown — clarity over completeness. Lead with a one-line bold summary of the diff. Follow it with up to five short bullets describing the actual changes. If there are real risks (nullability, missing tests, off-by-ones, breaking changes), add a brief **Review concerns** section; otherwise omit it. Reference the real symbols and file paths from the diff when they help. Never invent code that isn\'t in the diff. Never wrap your final answer in code fences.',
     '',
     `${filePart}\`\`\`diff`,
     trimmed,
@@ -160,7 +160,7 @@ export function buildCommitChatPayload(input: CommitChatPayloadInput): DiffChatP
       f.diff.length === 0
         ? '[binary or empty diff — file changed but no text content shown]'
         : isOversize
-          ? `${f.diff.slice(0, MAX_PER_FILE_CHARS_IN_COMMIT)}\n[file diff truncated by RunHQ — only the leading hunks were sent]`
+          ? `${f.diff.slice(0, MAX_PER_FILE_CHARS_IN_COMMIT)}\n[file diff truncated by LocalCove — only the leading hunks were sent]`
           : f.diff;
     return { ...f, body, perFileTruncated: isOversize };
   });
@@ -186,7 +186,7 @@ export function buildCommitChatPayload(input: CommitChatPayloadInput): DiffChatP
   let aggregated = fileBlocks.join('\n\n');
   let aggregateTruncated = false;
   if (aggregated.length > MAX_COMMIT_DIFF_CHARS) {
-    aggregated = `${aggregated.slice(0, MAX_COMMIT_DIFF_CHARS)}\n[changeset truncated by RunHQ — trailing files were dropped to fit the model budget]`;
+    aggregated = `${aggregated.slice(0, MAX_COMMIT_DIFF_CHARS)}\n[changeset truncated by LocalCove — trailing files were dropped to fit the model budget]`;
     aggregateTruncated = true;
   }
 
@@ -214,7 +214,7 @@ export function buildCommitChatPayload(input: CommitChatPayloadInput): DiffChatP
   // then enumerate the per-file specifics. Without that nudge,
   // models default to a flat per-file recap that buries the lede.
   const contextSystemMessage = [
-    `User clicked "Explain ${scopeNoun}" in RunHQ. The user wants to understand the ${scopeNoun} as a whole, not a file-by-file recap. Write plain English in GitHub-flavoured Markdown — clarity over completeness. Lead with a single bold sentence stating the intent of the ${scopeNoun} (the *why*, not just the *what*). Follow it with up to six short bullets covering the substantive changes; group related files into one bullet when they share intent (e.g. "rename foo→bar across X.cs / Y.cs / Z.cs"). If there are real risks (nullability, missing tests, breaking changes, perf regressions, security-adjacent edits), add a brief **Review concerns** section; otherwise omit it. Reference real symbols and file paths from the diff when they help. Never invent code or files that aren't in the diff. Never wrap your final answer in code fences.`,
+    `User clicked "Explain ${scopeNoun}" in LocalCove. The user wants to understand the ${scopeNoun} as a whole, not a file-by-file recap. Write plain English in GitHub-flavoured Markdown — clarity over completeness. Lead with a single bold sentence stating the intent of the ${scopeNoun} (the *why*, not just the *what*). Follow it with up to six short bullets covering the substantive changes; group related files into one bullet when they share intent (e.g. "rename foo→bar across X.cs / Y.cs / Z.cs"). If there are real risks (nullability, missing tests, breaking changes, perf regressions, security-adjacent edits), add a brief **Review concerns** section; otherwise omit it. Reference real symbols and file paths from the diff when they help. Never invent code or files that aren't in the diff. Never wrap your final answer in code fences.`,
     '',
     headerLines.join('\n'),
     '',

@@ -70,7 +70,7 @@ async fn resolve_remote_image(src: &str) -> AppResult<String> {
         .map_err(|e| AppError::Other(format!("remote image client init failed: {e}")))?;
     let resp = client
         .get(src)
-        .header(USER_AGENT, "RunHQ docs image resolver")
+        .header(USER_AGENT, "LocalCove docs image resolver")
         .send()
         .await
         .map_err(|e| AppError::Other(format!("fetch image {src}: {e}")))?;

@@ -23,7 +23,7 @@ Examples of unacceptable behaviour:
 
 ## Enforcement
 
-Instances of abusive behaviour may be reported to the maintainers via a direct message on GitHub to [@erdembas](https://github.com/erdembas). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive behaviour may be reported to the LocalCove maintainer via a direct message on GitHub to [@0xAiKang](https://github.com/0xAiKang). All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
 

@@ -9,7 +9,7 @@ use super::super::{apply_language_to_vec, chat_completion, AiProvider, ChatMessa
 /// Maximum diff payload we'll send to the LLM. Big monorepo commits can
 /// blow past 100k tokens easily; truncating here keeps cost predictable
 /// AND avoids 400 "context too long" errors that'd otherwise look like
-/// a RunHQ bug. We truncate from the END since the diff header (file
+/// a LocalCove bug. We truncate from the END since the diff header (file
 /// list) is the most informative chunk when context is scarce.
 pub(in crate::ai) const MAX_DIFF_CHARS: usize = 16_000;
 
@@ -19,7 +19,7 @@ pub(in crate::ai) fn truncate_for_prompt(diff: &str) -> String {
     }
     let mut s = diff[..MAX_DIFF_CHARS].to_string();
     s.push_str(
-        "\n\n[diff truncated by RunHQ — only the first chunk was sent to keep the prompt small]",
+        "\n\n[diff truncated by LocalCove — only the first chunk was sent to keep the prompt small]",
     );
     s
 }

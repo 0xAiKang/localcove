@@ -24,7 +24,7 @@ export function EmptyNotesState({ onCreate, serviceName }: EmptyNotesStateProps)
       </Button>
       <p className="text-fg-muted/90 max-w-sm text-[11px] leading-relaxed">
         <Lock className="mr-1 inline-block h-3 w-3 align-[-2px]" />
-        Local-only — saved to your RunHQ folder, never to the repo. AI Chat will pick this up as
+        Local-only — saved to your LocalCove folder, never to the repo. AI Chat will pick this up as
         context for "Project Q&A".
       </p>
     </div>

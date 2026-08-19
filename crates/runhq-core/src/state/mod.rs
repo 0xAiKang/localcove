@@ -1,6 +1,6 @@
 //! Persisted user configuration.
 //!
-//! Layout: a single JSON file at `$RUNHQ_HOME/config.json`. Writes are atomic
+//! Layout: a single JSON file at `$LOCALCOVE_HOME/config.json`. Writes are atomic
 //! (tmp-file + rename) so a crash mid-save cannot corrupt user data.
 
 mod shortcuts;

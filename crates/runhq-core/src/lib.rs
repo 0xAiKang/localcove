@@ -11,7 +11,7 @@
 //!
 //! | Module      | Responsibility                                            |
 //! |-------------|-----------------------------------------------------------|
-//! | [`state`]   | Persisted user config (`$RUNHQ_HOME/config.json`).    |
+//! | [`state`]   | Persisted user config (`$LOCALCOVE_HOME/config.json`).|
 //! | [`process`] | Spawn/stop child processes with graceful shutdown.        |
 //! | [`logs`]    | Per-service ring buffer (bounded memory).                 |
 //! | [`ports`]   | Cross-platform TCP listener inspection and kill.          |

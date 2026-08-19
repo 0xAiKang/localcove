@@ -1,11 +1,11 @@
 //! AI provider integration.
 //!
-//! RunHQ talks to any OpenAI-compatible chat completions endpoint
+//! LocalCove talks to any OpenAI-compatible chat completions endpoint
 //! (`/chat/completions`). That umbrella covers OpenAI itself, Azure
 //! OpenAI (with a thin URL prefix), Ollama (`/v1/...`), LM Studio,
 //! Together, OpenRouter, Groq, DeepSeek, Mistral, and most local
 //! gateways — meaning a single transport keeps the core surface tiny
-//! while still letting the user point RunHQ at literally anything.
+//! while still letting the user point LocalCove at literally anything.
 //!
 //! This module is deliberately UI/Tauri-free so it stays unit-testable
 //! and reusable from a future CLI. Persistence of provider records lives

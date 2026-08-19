@@ -111,7 +111,7 @@ export function AiProviderManager() {
         <>
           <div className="mb-3 flex items-center justify-between gap-3">
             <p className="text-fg-dim text-[11.5px] leading-snug">
-              RunHQ talks to any service that speaks the OpenAI Chat Completions API — cloud
+              LocalCove talks to any service that speaks the OpenAI Chat Completions API — cloud
               gateways (OpenAI, OpenRouter, Groq, …) or a local server on{' '}
               <span className="text-fg/80 font-mono text-[10.5px]">localhost</span> (Ollama, LM
               Studio). Add one or more, mark a default, and the AI surfaces will use it.

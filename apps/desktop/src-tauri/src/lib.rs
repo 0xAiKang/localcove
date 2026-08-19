@@ -1,4 +1,4 @@
-//! RunHQ desktop shell.
+//! LocalCove desktop shell, derived from RunHQ.
 //!
 //! This crate is intentionally thin. All domain logic lives in
 //! [`runhq_core`]; this shell is responsible for:
@@ -34,7 +34,6 @@ pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_opener::init())
-        .plugin(tauri_plugin_updater::Builder::new().build())
         .plugin(tauri_plugin_process::init())
         .plugin(tauri_plugin_global_shortcut::Builder::new().build())
         .plugin(tauri_plugin_clipboard_manager::init())
@@ -159,7 +158,7 @@ pub fn run() {
             tray_hint::show_tray_hint,
         ])
         .build(tauri::generate_context!())
-        .expect("error while building RunHQ")
+        .expect("error while building LocalCove")
         .run(|app_handle, event| {
             #[cfg(target_os = "macos")]
             if let tauri::RunEvent::Reopen {

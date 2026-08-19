@@ -21,7 +21,7 @@ export function QuickActionFooter({ inDrill }: { inDrill: boolean }) {
         <span>esc {inDrill ? 'back' : 'close'}</span>
         <span className="ml-auto flex items-center gap-1">
           <Zap className="text-accent h-2.5 w-2.5" />
-          RunHQ
+          LocalCove
         </span>
       </div>
     </div>

@@ -40,7 +40,7 @@ export function buildWorkspaceReportChatPayload(facts: WorkspaceFacts): Workspac
     factsJson.length > MAX_FACTS_CHARS ? factsJson.slice(0, MAX_FACTS_CHARS) : factsJson;
 
   const systemBase =
-    "You are RunHQ's portfolio-review assistant — an experienced tech lead reading a one-page workspace snapshot for a working engineer. " +
+    "You are LocalCove's portfolio-review assistant — an experienced tech lead reading a one-page workspace snapshot for a working engineer. " +
     'Answer in GitHub-flavoured Markdown using exactly four sections in this order: ' +
     '**TL;DR** (one sentence — the single most important thing to do today), ' +
     "**Risk hotspots** (up to four bullets, each naming a specific project and the concrete reason it's risky — network/strong copyleft license contamination, RCE-class CVEs, repeated crashes, dirty trees blocking deploys, weeks of staleness on a critical service), " +

@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "RunHQ",
+  "productName": "LocalCove",
   "version": "1.1.0",
-  "identifier": "io.github.erdembas.runhq",
+  "identifier": "io.github.aikang.localcove",
   "build": {
     "beforeDevCommand": "pnpm --filter @runhq/desktop dev",
     "devUrl": "http://localhost:1420",
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "RunHQ",
+        "title": "LocalCove",
         "width": 1600,
         "height": 1000,
         "minWidth": 1024,
@@ -41,10 +41,10 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "createUpdaterArtifacts": true,
+    "createUpdaterArtifacts": false,
     "category": "DeveloperTool",
-    "shortDescription": "The universal local service orchestrator.",
-    "longDescription": "RunHQ manages native local dev processes (Node, Go, .NET, Python, Docker Compose) from a single UI — with port watchdog, unified logs, and stacks.",
+    "shortDescription": "A local cockpit for projects, services, ports, and logs.",
+    "longDescription": "LocalCove brings local projects, native development processes, ports, logs, Git state, and AI-assisted diagnostics into one private desktop workspace.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
@@ -59,14 +59,6 @@
       "appimage": {
         "bundleMediaFramework": false
       }
-    }
-  },
-  "plugins": {
-    "updater": {
-      "endpoints": [
-        "https://runhq.dev/api/updates/latest"
-      ],
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFBMEYzQzM5M0M5RTE3REEKUldUYUY1NDhPVHdQcW5ja3JrQXlXdy91Tzd2aERuOUdLQW5JdTBIOFFRZTdETmNQZTR3M0Y2clQK"
     }
   }
 }

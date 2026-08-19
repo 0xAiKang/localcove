@@ -4,8 +4,8 @@ version = "1.1.0" # x-release-please-version
 edition = "2021"
 rust-version = "1.77"
 license = "MIT"
-repository = "https://github.com/erdembas/runhq"
-description = "Core domain logic for RunHQ: process supervision, port inspection, project scanning, persisted state."
+repository = "https://github.com/0xAiKang/localcove"
+description = "Core domain logic for LocalCove: process supervision, port inspection, project scanning, persisted state."
 
 [lib]
 name = "runhq_core"

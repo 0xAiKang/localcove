@@ -12,7 +12,7 @@ import { SettingsPageShell, SettingsSection } from '../SettingsView';
  * Today this is the dependency-scan history. Future tenants of this
  * page (overview snapshots, terminal scrollback caches, etc.) will
  * each get their own `SettingsSection` so the user has one
- * predictable home for "RunHQ has cached X for me, let me see /
+ * predictable home for "LocalCove has cached X for me, let me see /
  * clear it".
  */
 export function DataCategory({ description }: { description?: string }) {
@@ -84,7 +84,7 @@ export function DataCategory({ description }: { description?: string }) {
       {stateDir && (
         <SettingsSection
           title="Storage location"
-          description="Configuration, cached scans, and AI provider settings live in this directory. Quit RunHQ before backing it up to avoid copying a half-written sqlite file."
+          description="Configuration, cached scans, and AI provider settings live in this directory. Quit LocalCove before backing it up to avoid copying a half-written sqlite file."
         >
           <div className="border-border/50 bg-surface/40 rounded-app-sm border px-3 py-2.5">
             <div className="text-fg-dim mb-1 text-[10px] tracking-wider uppercase">

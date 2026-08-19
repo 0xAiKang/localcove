@@ -136,7 +136,7 @@ export function buildItems(deps: BuildItemsDeps): ListItem[] {
     subActions.push({
       type: 'sub-action',
       serviceId: svc.id,
-      label: 'Show in RunHQ',
+      label: 'Show in LocalCove',
       icon: <TextSearch className="h-3.5 w-3.5" />,
       actionKey: 'show-in-runhq',
       run: tracked(svc.id, 'show-in-runhq', async () => {

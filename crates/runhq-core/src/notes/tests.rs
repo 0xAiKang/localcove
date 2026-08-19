@@ -5,7 +5,7 @@ use std::sync::Mutex;
 static SERIAL: Mutex<()> = Mutex::new(());
 
 fn isolated_home(tmp: &tempfile::TempDir) {
-    std::env::set_var("RUNHQ_HOME", tmp.path());
+    std::env::set_var("LOCALCOVE_HOME", tmp.path());
 }
 
 #[test]

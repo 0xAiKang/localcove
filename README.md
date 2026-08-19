@@ -1,186 +1,94 @@
-<p align="center">
-  <img src="docs/icon.png" alt="RunHQ" width="128" height="128" />
-</p>
+# LocalCove
 
-<h1 align="center">RunHQ</h1>
+LocalCove is a private, local-first cockpit for projects, development services,
+ports, logs, Git state, and AI-assisted diagnostics.
 
-<p align="center">
-  <b>Replace terminal-tab chaos with one local dev cockpit.</b><br />
-  Run every project, service, log, port, git state, CVE, and AI triage flow from one window.
-</p>
+It is a maintained downstream of [RunHQ](https://github.com/erdembas/runhq),
+created for personal workflows and long-term customization while preserving a
+clean path for upstream synchronization.
 
-<p align="center">
-  <a href="./LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-blue.svg" /></a>
-  <a href="https://runhq.dev"><img alt="website" src="https://img.shields.io/badge/runhq.dev-live-orange" /></a>
-  <img alt="platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey" />
-  <img alt="ram" src="https://img.shields.io/badge/RAM-%3C100MB-green" />
-  <img alt="telemetry" src="https://img.shields.io/badge/telemetry-zero-brightgreen" />
-</p>
+## Why the name
 
-<p align="center">
-  <a href="https://runhq.dev/">
-    <img src="docs/dashboard.png" alt="RunHQ dashboard showing local projects, health chips, and service actions" width="100%" />
-  </a>
-</p>
+A cove is a sheltered place where many moving things can gather safely.
+LocalCove applies that idea to local development: projects, ports, processes,
+logs, and tools come together in one calm control surface.
 
-<p align="center">
-  <a href="https://runhq.dev/#install"><strong>Install</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://runhq.dev">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/erdembas/runhq/issues">Issues</a>
-  &nbsp;·&nbsp;
-  <a href="./ROADMAP.md">Roadmap</a>
-</p>
+## Current status
 
----
+LocalCove is in its first downstream development phase. The initial changes are
+deliberately limited to identity and isolation:
 
-## The Moment
+- independent application identity: `io.github.aikang.localcove`;
+- independent state directory: `~/.localcove`;
+- optional override through `$LOCALCOVE_HOME`;
+- upstream RunHQ automatic updates disabled;
+- `main` reserved for mirroring upstream;
+- `localcove` used as the product-development branch.
 
-Open RunHQ and it should answer the question your terminal tabs usually hide:
+The internal Rust crate names, npm workspace scopes, Tauri event names, and
+local-storage keys still use the `runhq` namespace where they are implementation
+details. Keeping those internals stable reduces unnecessary merge conflicts.
 
-> What is on this machine, what is running, and what needs my attention?
+## What it inherits
 
-RunHQ discovers your local projects, groups services into stacks, starts commands, opens terminal-grade log tabs, watches ports, tracks workspace health, and gives AI the whole local context when you ask for a triage plan.
-
-## Why
-
-Your editor is excellent at one repo. Your local dev life is not one repo.
-
-Every terminal tab is a task you are carrying in your head: frontend, API, worker, database, logs, `lsof -i :3000`, a forgotten README, a stale dependency scan. RunHQ turns that daily ritual into a persistent local workspace.
-
-It does not replace your IDE, Docker, tmux, or terminal. It sits above them so your project portfolio stops living in your head.
-
-## What It Does
-
-- **Discovers local projects** across Node, Bun, Deno, Go, Rust, .NET, Python, Java, Ruby, PHP, and Docker Compose.
-- **Runs services and stacks** with multi-command support, graceful shutdown, command log tabs, and terminal-grade output.
-- **Shows workspace health** with CVE, outdated dependency, stale scan, dirty git, process, and port signals.
-- **Opens the right tool fast** with editor launch, project actions, global quick actions, and a cross-project command palette.
-- **Keeps logs usable** with terminal-grade ANSI rendering, search, follow mode, copy, and AI triage.
-- **Lets AI reason across the workspace** through your own OpenAI-compatible endpoint, local or cloud.
-
-## Install
-
-### macOS
-
-```bash
-brew tap erdembas/tap
-brew install --cask runhq
-```
-
-Upgrade later with:
-
-```bash
-brew upgrade --cask runhq
-```
-
-### Direct Downloads
-
-Download the latest installer from [GitHub Releases](https://github.com/erdembas/runhq/releases/latest).
-
-- **macOS:** `.dmg` for Apple Silicon or Intel
-- **Linux:** `.deb`, `.rpm`, or `.AppImage`
-- **Windows:** `.exe` or `.msi`
-
-RunHQ auto-updates after the first install.
-
-## Local-First
-
-- No account.
-- No telemetry.
-- State lives under `~/.runhq/`.
-- AI can run fully local through Ollama, LM Studio, vLLM, llama.cpp, or any OpenAI-compatible endpoint.
-- Config is stored as human-readable JSON.
-- Chat, scan, and timeline data are stored in local SQLite databases.
-
-## How It Fits
-
-| Need                   | Typical tool                 | RunHQ adds                                                         |
-| ---------------------- | ---------------------------- | ------------------------------------------------------------------ |
-| Start one repo         | Foreman, Overmind, PM2       | Multi-project dashboard, stacks, logs, ports, git, health, AI      |
-| Run containers         | Docker Desktop               | Non-container services, repo context, command logs, editor actions |
-| Jump into code         | IDE recent projects          | Every project on disk, regardless of IDE                           |
-| Remember project state | Notes, shell aliases, memory | Persistent local registry and health snapshot                      |
+- Project discovery across Node, Bun, Deno, Go, Rust, .NET, Python, Java, Ruby,
+  PHP, and Docker Compose.
+- Service and stack lifecycle management with graceful shutdown.
+- Unified terminal-grade logs and embedded terminals.
+- Port monitoring and project-level resource visibility.
+- Git status, diff, history, notes, dependency checks, and local AI workflows.
+- A headless Rust core with a React + Tauri desktop shell.
+- Cross-platform CI for macOS, Linux, and Windows.
 
 ## Development
 
 Requirements:
 
 - Node.js 22+
-- pnpm 9.14.4 via Corepack
+- pnpm 9+
 - Rust stable with `rustfmt` and `clippy`
-- Platform dependencies required by Tauri
+- Tauri platform dependencies
 
 ```bash
-git clone https://github.com/erdembas/runhq.git
-cd runhq
 pnpm install
 pnpm tauri:dev
 ```
 
-Common checks:
+Checks:
 
 ```bash
+pnpm format:check
 pnpm lint
 pnpm typecheck
-cargo test -p runhq-core
+pnpm build
+cargo fmt --all --check
 cargo clippy --all-targets -- -D warnings
-cargo fmt --all
+cargo test -p runhq-core
 ```
 
-### Repo layout
+## Branch and remote model
 
-This is a pnpm workspace with two apps and two shared packages:
-
-```
-runner-hq/
-├── apps/
-│   ├── desktop/         # Tauri + React desktop app (the product)
-│   └── site/            # Next.js marketing site (runhq.dev)
-└── packages/
-    ├── cockpit-ui/      # Presentational React layer — single source
-    │                    # of truth for every visual primitive in
-    │                    # both apps. See packages/cockpit-ui/README.md
-    └── cockpit-types/   # Shared TypeScript definitions for IPC,
-                         # services, scans, resources.
+```text
+erdembas/runhq (upstream)
+          |
+          v
+        main        clean upstream mirror
+          |
+          v
+      localcove     LocalCove product changes
 ```
 
-**Single source of truth rule:** every component used by both the
-desktop app and the marketing site lives in `@runhq/cockpit-ui`. The
-desktop app composes those primitives with Zustand + Tauri IPC
-wrappers; the marketing site composes them with mock fixtures from
-`apps/site/src/lib/fixtures/`. Edit cockpit-ui once, both surfaces
-re-render — no copy-paste, no version drift, no separate build step
-(pnpm `workspace:*` symlinks the package directly).
+See [UPSTREAM.md](./UPSTREAM.md) for the synchronization procedure and the list
+of intentional downstream differences.
 
-If you're touching anything visual, start with
-[`packages/cockpit-ui/README.md`](./packages/cockpit-ui/README.md).
+## Data safety
 
-### Marketing site (`runhq.dev`)
+LocalCove does not read, migrate, or overwrite the official RunHQ state at
+`~/.runhq`. Its state lives at `~/.localcove` by default. The official RunHQ
+updater is disabled until LocalCove has its own signed release channel.
 
-The runhq.dev landing page lives in `apps/site/` (Next.js 15, App
-Router, static export). It mounts real `@runhq/cockpit-ui` React
-components — the same primitives the desktop app ships — fed mock
-workspace fixtures, so the demos are not screenshots but live
-renders. Cutover from the legacy `docs/index.html` to this build is
-documented in [`docs/CUTOVER.md`](./docs/CUTOVER.md).
+## Attribution and license
 
-```bash
-pnpm site:dev          # Next dev server on http://localhost:4318
-pnpm site:build        # static export to apps/site/out/ + carry-over assets
-pnpm site:preview      # serve the production export locally
-```
-
-Cloudflare Pages build settings after cutover:
-
-- Build command: `pnpm install --frozen-lockfile && pnpm site:build`
-- Build output: `apps/site/out`
-
-## Contributing
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md). The most useful contributions are runtime providers, scanner improvements, platform-specific fixes, and focused UX refinements.
-
-## License
-
-MIT © [Erdem Baş](https://github.com/erdembas). See [LICENSE](./LICENSE).
+LocalCove is derived from RunHQ by Erdem Baş and remains available under the MIT
+license. The original copyright and license notice are preserved in
+[LICENSE](./LICENSE); downstream attribution is recorded in [NOTICE](./NOTICE).

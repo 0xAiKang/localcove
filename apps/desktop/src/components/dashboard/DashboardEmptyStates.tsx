@@ -33,7 +33,7 @@ export function FreshWorkspaceEmpty({ onScan, onAddService }: FreshWorkspaceEmpt
         </div>
         <h2 className="text-fg text-xl font-semibold tracking-tight">Ready when you are</h2>
         <p className="text-fg-muted mt-2 text-[13px] leading-relaxed">
-          Point RunHQ at a project folder to auto-detect scripts, or add your first service
+          Point LocalCove at a project folder to auto-detect scripts, or add your first service
           manually.
         </p>
         <div className="mt-6 flex items-center justify-center gap-2">

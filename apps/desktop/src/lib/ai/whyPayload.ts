@@ -115,7 +115,7 @@ export function buildWhyChatPayload(p: ProjectOverview): WhyChatPayload {
   // unambiguous to the model and easy to debug if the conversation
   // ever needs to be replayed against a different provider.
   const contextSystemMessage = [
-    `User is asking about a flagged project from the RunHQ dashboard. Headline: "${headline}".`,
+    `User is asking about a flagged project from the LocalCove dashboard. Headline: "${headline}".`,
     'These are the project facts. Cite specific numbers when explaining the situation.',
     '',
     '```json',

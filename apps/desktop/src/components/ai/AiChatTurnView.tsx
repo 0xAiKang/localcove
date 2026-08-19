@@ -59,7 +59,7 @@ export const TurnView = memo(function TurnView({
       </div>
     );
   }
-  // Compact model label shown next to the "RunHQ AI" header. We
+  // Compact model label shown next to the "LocalCove AI" header. We
   // prefer the model id (what the user actually picked in the
   // picker — "gpt-4o-mini", "glm-5.1") over the provider's display
   // name, falling back to the latter when the provider has no
@@ -77,7 +77,7 @@ export const TurnView = memo(function TurnView({
         ) : (
           <Sparkles className="text-accent h-2.5 w-2.5" />
         )}
-        <span>RunHQ AI</span>
+        <span>LocalCove AI</span>
         {modelLabel && (
           <>
             <span className="text-fg-dim/40 font-normal tracking-normal normal-case" aria-hidden>

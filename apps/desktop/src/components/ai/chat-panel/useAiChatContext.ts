@@ -50,7 +50,7 @@ export function useAiChatContext({
 
   const contextSystemMessage = useMemo(() => {
     if (!selectedService) return null;
-    const lines: string[] = ['User is currently looking at this RunHQ context:'];
+    const lines: string[] = ['User is currently looking at this LocalCove context:'];
     lines.push(`- Active service: \`${selectedService.name}\` (cwd: ${selectedService.cwd})`);
     if (selectedService.tags?.length) lines.push(`  tags: ${selectedService.tags.join(', ')}`);
     if (projectNotesContext) lines.push('', projectNotesContext);

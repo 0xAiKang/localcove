@@ -9,14 +9,14 @@ export function TrayVisual() {
         <span className="text-fg-dim ml-auto text-[11px] tracking-tight">macOS menu bar</span>
         <span
           className="bg-surface-muted border-border flex h-5 w-5 items-center justify-center rounded-md border"
-          aria-label="RunHQ tray icon"
+          aria-label="LocalCove tray icon"
         >
           <img src="/runhq.svg" alt="" className="h-4 w-4" />
         </span>
       </div>
       <div className="border-border bg-surface-overlay rounded-b-[10px] border border-t-0 px-3 py-2">
         <div className="flex items-center justify-between text-[12px]">
-          <span className="text-fg">Show RunHQ</span>
+          <span className="text-fg">Show LocalCove</span>
           <span className="text-fg-dim font-mono text-[10px]">click tray</span>
         </div>
         <div className="bg-border/60 my-1.5 h-px" />

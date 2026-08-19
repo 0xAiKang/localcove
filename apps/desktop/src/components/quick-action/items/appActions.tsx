@@ -22,7 +22,7 @@ export function buildAppActions({
     {
       type: 'app-action' as const,
       id: 'open-app',
-      label: 'Open RunHQ',
+      label: 'Open LocalCove',
       subtitle: 'Show the main application window',
       shortcut: modChord('1'),
       icon: <LayoutDashboard className="h-4 w-4" />,

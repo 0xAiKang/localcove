@@ -205,7 +205,7 @@ export function TrayHintBanner() {
           gap: 12,
           alignItems: 'flex-start',
           // Ember-tinted glass. Matches the accent gradient used on the
-          // primary CTA so the banner reads as a RunHQ surface, not a
+          // primary CTA so the banner reads as a LocalCove surface, not a
           // system toast pretending to be one.
           background: palette.surface,
           border: palette.border,
@@ -249,7 +249,7 @@ export function TrayHintBanner() {
               letterSpacing: '-0.01em',
             }}
           >
-            RunHQ is still running
+            LocalCove is still running
           </div>
           <div
             style={{

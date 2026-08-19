@@ -157,7 +157,7 @@ export function PortManager({ onClose }: Props) {
           busy={busy}
           onKill={handleKill}
           emptyMessage="No other listening ports detected."
-          emptyHint="Ports bound by processes outside RunHQ appear here."
+          emptyHint="Ports bound by processes outside LocalCove appear here."
         />
       </div>
       {pendingConfirm && (
